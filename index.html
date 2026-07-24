@@ -8,6 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<!--
+  GOOGLE ADSENSE — replace ca-pub-9659641195994032 below with your real
+  Publisher ID once your AdSense account is approved. This one script
+  tag enables ads site-wide; the <ins> blocks further down mark WHERE
+  ads can appear once you've created ad units in your AdSense dashboard.
+-->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9659641195994032" crossorigin="anonymous"></script>
 <style>
 :root{
   --navy:#141c2b; --navy2:#1c2740;
@@ -95,6 +102,12 @@ button.full{width:100%; padding:12px;}
 select{padding:10px 12px; border:1px solid var(--line); border-radius:8px; font-size:0.9rem; width:100%; font-family:var(--font-b); background:#fff;}
 .exp-total{font-family:var(--font-h); font-size:1.6rem; text-align:center; margin:10px 0; color:var(--teal);}
 canvas{max-width:100%;}
+.ad-slot{
+  background:#fafafa; border:1px dashed #d1d5db; border-radius:10px;
+  padding:14px; margin-top:18px; text-align:center; font-size:0.7rem;
+  color:#9ca3af; text-transform:uppercase; letter-spacing:0.05em; min-height:60px;
+  display:flex; align-items:center; justify-content:center;
+}
 
 footer{text-align:center; color:var(--muted); font-size:0.8rem; margin-top:30px;}
 </style>
@@ -113,6 +126,17 @@ footer{text-align:center; color:var(--muted); font-size:0.8rem; margin-top:30px;
     <h2>☀️ Outdoor Activity Weather Advisor</h2>
     <div id="weatherBox">Loading current weather…</div>
   </div>
+
+  <!-- AD UNIT 1 — top of page, high visibility.
+       Replace data-ad-slot value with a real slot ID from your AdSense
+       dashboard once you've created an ad unit there. -->
+  <ins class="adsbygoogle ad-slot"
+       style="display:block"
+       data-ad-client="ca-pub-9659641195994032"
+       data-ad-slot="0000000000"
+       data-ad-format="auto"
+       data-full-width-responsive="true">Ad space</ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
 <!-- Healthy Vitals Guide -->
   <div class="card" style="background:#fffbeb; border-color:#fde68a;">
@@ -248,6 +272,15 @@ footer{text-align:center; color:var(--muted); font-size:0.8rem; margin-top:30px;
     <button class="secondary full" style="margin-top:8px;" onclick="resetWater()">Reset for the day</button>
   </div>
 
+  <!-- AD UNIT 2 — mid-page, between the tracking tools -->
+  <ins class="adsbygoogle ad-slot"
+       style="display:block"
+       data-ad-client="ca-pub-9659641195994032"
+       data-ad-slot="0000000001"
+       data-ad-format="auto"
+       data-full-width-responsive="true">Ad space</ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
 <!-- Expense Tracker -->
   <div class="card">
     <h2>💵 Expense Tracker</h2>
@@ -355,6 +388,15 @@ footer{text-align:center; color:var(--muted); font-size:0.8rem; margin-top:30px;
     <p><strong>Android/Chrome:</strong> Tap ⋮ menu → "Add to Home Screen"</p>
     <p><strong>iPhone/Safari:</strong> Tap Share icon → "Add to Home Screen"</p>
   </div>
+
+  <!-- AD UNIT 3 — near the bottom, before Share -->
+  <ins class="adsbygoogle ad-slot"
+       style="display:block"
+       data-ad-client="ca-pub-9659641195994032"
+       data-ad-slot="0000000002"
+       data-ad-format="auto"
+       data-full-width-responsive="true">Ad space</ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
 <!-- Share -->
   <div class="card">
